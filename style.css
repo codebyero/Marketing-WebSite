@@ -1,0 +1,378 @@
+body{
+    margin: 0;
+    font-family: 'Lato', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.5;
+}
+.navbar{
+    margin: 0;
+    position: fixed;
+    width: 100%;
+    background-color: whitesmoke;
+    top: 0;
+    z-index: 1;
+    font-size: 18px;
+}
+.navbar-list-container{
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+.navbar-list{
+    list-style: none;
+    width: 25%;
+    padding: 8px 16px;
+    vertical-align: middle;
+    text-align: center;
+    cursor: pointer;
+}
+.navbar-list:hover{
+    background-color: lightgray;
+}
+.navbar-list > a{
+    text-decoration: none;
+    color: black;
+}
+.mainSection{
+    max-width: 1100px;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.home-section{
+    margin-top: 16px;
+    margin-bottom: 16px;
+    padding: 0.01em 16px;
+}
+.home-section-title{
+    text-transform: uppercase;
+    font-size: 36px;
+    font-weight: bolder;
+}
+.first-grid-section{
+    padding: 0.01em 16px;
+}
+.first-grid-section-div{
+    padding-top: 64px;
+    padding-bottom: 64px;
+    text-align: center;
+}
+.first-grid-section-title{
+    padding-top: 16px;
+    padding-bottom: 16px;
+    border-bottom: 6px solid #616161 !important;
+    font-size: 24px;
+}
+.second-grid-section{
+    padding: 0.01em 16px;
+    display: flex;
+    width: 100%;
+}
+.design-div{
+    padding: 16px 16px;
+    width: 25%;
+    background-color: whitesmoke;
+}
+.branding-div{
+    padding: 16px 16px;
+    width: 25%;
+    background-color: rgb(153, 152, 152);
+}
+.consultation-div{
+    background-color: #616161;
+    color: white;
+    width: 25%;
+    padding: 16px 16px;
+}
+.promises-div{
+    background-color: black;
+    color: white;
+    width: 25%;
+    padding: 16px 16px;
+}
+.third-grid-section{
+    padding: 0 8px;
+}
+.third-grid-section-title{
+    padding-top: 64px;
+    padding-bottom: 64px;
+    text-align: center;
+}
+.features-section{
+    display: flex;
+    width: 100%;
+}
+.features-container{
+    width: 33%;
+    padding: 0.01em 8px;
+    margin-bottom: 16px;
+}
+.features-list{
+    border: 1px solid #ccc !important;
+    text-align: center;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+.features-list:hover{
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.2);
+}
+.first-feature-item{
+    border-bottom: 1px solid #ddd;
+    padding: 8px 16px;
+    color: white;
+    background-color: black;
+    padding-top: 32px;
+    padding-bottom: 32px;
+    font-size: 24px;
+}
+.feature-item{
+    padding: 8px 16px;
+    border-bottom: 1px solid #ddd;
+    padding-top: 16px !important;
+    padding-bottom: 16px !important;
+}
+.bold{
+    font-weight: bolder;
+}
+.price{
+    letter-spacing: 4px;
+    font-size: 30px;
+    font-weight: 400;
+}
+.period{
+    opacity: 0.60;
+}
+.last-feature-item{
+    padding: 8px 16px;
+    padding-top: 24px !important;
+    padding-bottom: 24px !important;
+    background-color: lightgrey;
+}
+.sign-up-button{
+    color: white;
+    background-color: #4caf50;
+    border: 0;
+    padding: 12px 24px;
+    cursor: pointer;
+    font: inherit;
+}
+.sign-up-button:hover{
+    background-color: rgb(172, 170, 170);
+    color: black;
+}
+.second-feature-item{
+    border-bottom: 1px solid #ddd;
+    padding: 8px 16px;
+    color: white;
+    background-color: gray;
+    padding-top: 32px;
+    padding-bottom: 32px;
+    font-size: 24px;
+}
+.about-section{
+    display: flex;
+    width: 100%;
+    padding: 0 8px;
+    margin-bottom: 16px;
+}
+.worker-card{
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.2);
+    max-width: 364px;
+    width: 100%;
+    margin: 0 8px;
+}
+.img{
+    vertical-align: middle;
+    width: 100%;
+}
+.about-worker{
+    padding: 0.01em 16px;
+}
+.worker-name{
+    font-size: 24px;
+    font-weight: 400;
+}
+.job-type{
+    opacity: 0.60;
+}
+.contact-button{
+    color: black;
+    background-color: whitesmoke;
+    cursor: pointer;
+    border: none;
+    text-align: center;
+    width: 100%;
+    padding: 8px 16px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+.contact-button:hover{
+    background-color: lightgrey;
+}
+.contact-form{ 
+    display: flex;
+    flex-direction: column;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    gap: 15px;
+}
+.contact-form > div{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.contact-form-input{
+    padding: 12px 16px;
+    border: 1px solid #ccc !important;
+}
+.contact-form-input:hover{
+    border-color: black !important;
+}
+.form-contact-button{
+    background-color: black;
+    color: white;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    padding: 12px 16px;
+}
+.form-contact-button:hover{
+    background-color: lightgray;
+    color: black;
+}
+.about-me-text{
+    margin: 0;
+}
+footer{
+    padding-top: 32px;
+    padding-bottom: 32px;
+    background-color: whitesmoke;
+    text-align: center;
+}
+.footer-title{
+    font-weight: 400;
+    font-size: 20px;
+}
+.footer-button{
+    border: 0;
+    background-color: black;
+    color: white;
+    margin: 16px;
+    padding: 8px 16px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.footer-button:hover{
+    background-color: lightgrey;
+    color: black;
+}
+.footer-icons{
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    margin-bottom: 16px;
+    margin-top: 16px;
+}
+.footer-icon{
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+.footer-icon:hover{
+    opacity: 0.60;
+}
+/* Responsive Design */
+@media (max-width: 767px) {
+    .navbar-list{
+        width: 100%;
+        font-size: smaller;
+    }
+    .second-grid-section{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: smaller;
+    }
+    .design-div, .branding-div, .consultation-div, .promises-div{
+        width: 100%;
+        font-size: smaller;
+    }
+    .features-section{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: smaller;
+    }
+    .about-section{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: smaller;
+    }
+    .contact-form{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: smaller;
+        margin-left: 16px;
+    }
+    .third-grid-section{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: smaller;
+    }
+    .features-container{
+        width: 100%;
+    }   
+}
+@media  (max-width: 1024px) and (min-width: 768px) {
+    .navbar-list{
+        width: 100%;
+        font-size: larger;
+    }
+    .second-grid-section{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: larger;
+    }
+    .design-div, .branding-div, .consultation-div, .promises-div{
+        width: 100%;
+        font-size: larger;
+    }
+    .features-section{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: larger;
+    }
+    .about-section{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: larger;
+    }
+    .contact-form{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: bigger;
+        margin-left: 16px;
+    }
+    .third-grid-section{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: larger;
+    }
+    .features-container{
+        width: 100%;
+    }
+    .worker-card{
+        max-width: 100%;
+    }
+}
